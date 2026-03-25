@@ -1,0 +1,33 @@
+{
+  "name": "create-estudio-app",
+  "version": "1.0.0",
+  "description": "Cria uma nova instância do template de estúdio de ensaio (CragEstudios)",
+  "bin": {
+    "create-estudio-app": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pedro-Luucas/create-estudio-app.git"
+  },
+  "homepage": "https://github.com/Pedro-Luucas/create-estudio-app#readme",
+  "bugs": {
+    "url": "https://github.com/Pedro-Luucas/create-estudio-app/issues"
+  },
+  "keywords": [
+    "estudio",
+    "booking",
+    "rehearsal",
+    "studio",
+    "create",
+    "template",
+    "nextjs"
+  ],
+  "author": "Pedro-Luucas",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
